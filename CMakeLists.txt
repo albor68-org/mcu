@@ -16,4 +16,5 @@ add_subdirectory(src)
 
 add_subdirectory(flash_n_debug)
 
-# add_subdirectory(doc)
+add_subdirectory(doc)
+
