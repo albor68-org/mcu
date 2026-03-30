@@ -2,6 +2,7 @@
 cmake_minimum_required(VERSION 3.20)
 message(CHECK_START "\tDoxygen documentation")
 
+set (DOXYGEN_GENERATE_RTF YES)
 
 find_package(Doxygen)
 
